@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — 9spriteStudio</title>
+  <meta name="description" content="Official support and contact page for 9spriteStudio 2D pixel art assets for Unity.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo_9s.png" alt="9spriteStudio logo">
+        <span>9spriteStudio</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#unity-setup">Unity Standards</a>
+        <a href="index.html#disclosure">AI Disclosure</a>
+        <a href="mailto:kittin.phm@gmail.com?subject=9spriteStudio%20Asset%20Support" class="btn btn-primary">Email Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section" style="border-bottom:none; min-height:calc(100vh - 180px);">
+    <div class="container" style="max-width:780px;">
+      <div class="section-head" style="margin-bottom:24px;">
+        <div class="section-kicker">Official Support</div>
+        <h1 style="margin:0 0 10px; font-size:2.1rem; letter-spacing:-0.025em;">How can we help?</h1>
+        <p>Contact <strong>9spriteStudio</strong> for technical help, Unity setup questions, missing-frame checks, updates, or licensing inquiries.</p>
+      </div>
+
+      <div class="support-card">
+        <h2 style="margin:0 0 6px; font-size:1.15rem;">Direct Support Email</h2>
+        <p style="margin:0; color:var(--muted); font-size:0.92rem;">Typical response time: <strong>24–48 business hours</strong> (English &amp; Thai).</p>
+        <div class="email-box">
+          <span class="email-addr" id="support-email">kittin.phm@gmail.com</span>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn btn-outline" id="copy-btn" onclick="copyEmail()">Copy</button>
+            <a class="btn btn-primary" href="mailto:kittin.phm@gmail.com?subject=9spriteStudio%20Support%20Request">Open Mail App</a>
+          </div>
+        </div>
+
+        <h3 style="margin:18px 0 6px; font-size:1rem;">Include in Your Message</h3>
+        <ul class="checklist">
+          <li><strong>Package name &amp; version</strong> (e.g., Dark Yokai Complete Kit v1.0)</li>
+          <li><strong>Unity version</strong> (e.g., Unity 6000.x or Unity 2022.3 LTS)</li>
+          <li><strong>Render Pipeline</strong> (Built-in RP or URP 2D)</li>
+          <li><strong>Issue summary</strong> with screenshots or Console errors if applicable</li>
+        </ul>
+
+        <div class="notice">
+          <strong>AI Disclosure Notice:</strong> Base concepts and initial sprite frames in 9spriteStudio packages are created with AI-assisted generation tools, then manually selected, cleaned, trimmed, structured, and tested inside Unity prior to release.
+        </div>
+
+        <div class="notice" style="margin-top:12px;">
+          <strong>Privacy Policy:</strong> This support page collects no cookies or analytics. Messages sent to <strong>kittin.phm@gmail.com</strong> are used strictly to answer your support inquiry.
+        </div>
+      </div>
+
+      <p style="margin-top:20px; font-size:0.9rem;">
+        <a href="index.html" style="color:var(--accent); font-weight:700;">&larr; Back to 9spriteStudio Portfolio</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="assets/logo_9s.png" alt="9spriteStudio" style="width:26px; height:26px; border-radius:50%;">
+        <span>&copy; 2026 <strong>9spriteStudio</strong>. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="mailto:kittin.phm@gmail.com">kittin.phm@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copyEmail() {
+      const addr = document.getElementById("support-email").textContent.trim();
+      const btn = document.getElementById("copy-btn");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(addr).then(() => {
+          btn.textContent = "Copied!";
+          setTimeout(() => { btn.textContent = "Copy"; }, 1800);
+        });
+      }
+    }
+  </script>
+</body>
+</html>
